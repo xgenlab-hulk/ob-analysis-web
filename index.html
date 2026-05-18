@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Ads 竞品 OB 流程分析中心</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="app-header">
+  <div class="app-header-inner">
+    <div class="app-title">
+      AI Ads 竞品 OB 流程分析中心
+      <span class="sub">Competitive Onboarding Analysis Hub</span>
+    </div>
+    <div class="app-meta">v1.0 · 2026-05</div>
+  </div>
+  <nav class="tabs-nav">
+    <button class="tab-button active" data-tab="overview">① 总览 <span class="count" id="cnt-total">—</span></button>
+    <button class="tab-button" data-tab="deep-dive">② 单竞品深拆</button>
+    <button class="tab-button" data-tab="compare">③ 跨竞品对比</button>
+    <button class="tab-button" data-tab="patterns">④ 设计模式库</button>
+    <button class="tab-button" data-tab="methodology">⑤ 分析方法论</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ─────────────────────────── Tab 1: 总览 ─────────────────────────── -->
+  <section id="tab-overview" class="tab-pane active">
+    <h2>所有竞品</h2>
+    <p class="lede">点击任意已完成的竞品卡片，进入该竞品的深拆分析。占位卡片等待视频上传后填充。</p>
+    <div id="competitor-grid" class="competitor-grid"></div>
+  </section>
+
+  <!-- ───────────────────────── Tab 2: 单竞品深拆 ───────────────────────── -->
+  <section id="tab-deep-dive" class="tab-pane">
+    <h2>单竞品深拆</h2>
+    <p class="lede">L1–L6 六层信息完整展示，含三板斧逐屏打分曲线、Paywall 拆解、关键洞察。</p>
+    <div id="dd-selector" class="deep-dive-selector"></div>
+    <div id="dd-content"></div>
+  </section>
+
+  <!-- ───────────────────────── Tab 3: 跨竞品对比 ───────────────────────── -->
+  <section id="tab-compare" class="tab-pane">
+    <h2>跨竞品对比</h2>
+    <p class="lede">选 2 个及以上竞品，叠加三板斧曲线并对比 L1/L4 关键字段。</p>
+    <div id="compare-selector" class="compare-selector"></div>
+    <div class="card">
+      <h3>三板斧曲线叠加</h3>
+      <p class="small muted mb-12">每条曲线代表一个竞品 × 一个维度。注意不同竞品的"屏数"不一定一致——横轴是相对位置（百分比）。</p>
+      <div style="display:flex; gap:24px; flex-wrap:wrap;">
+        <div style="flex:1; min-width:300px;">
+          <h4 class="emotion-text">情绪 Emotion</h4>
+          <div style="height:240px; position:relative;"><canvas id="compare-emotion" role="img" aria-label="情绪曲线叠加图"></canvas></div>
+        </div>
+        <div style="flex:1; min-width:300px;">
+          <h4 class="expectation-text">预期 Expectation</h4>
+          <div style="height:240px; position:relative;"><canvas id="compare-expectation" role="img" aria-label="预期曲线叠加图"></canvas></div>
+        </div>
+        <div style="flex:1; min-width:300px;">
+          <h4 class="value-text">价值感知 Value</h4>
+          <div style="height:240px; position:relative;"><canvas id="compare-value" role="img" aria-label="价值感知曲线叠加图"></canvas></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>关键字段对比</h3>
+      <div id="compare-table-wrap" style="overflow-x:auto;"></div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────── Tab 4: 设计模式库 ─────────────────────── -->
+  <section id="tab-patterns" class="tab-pane">
+    <h2>设计模式库</h2>
+    <p class="lede">所有 tag 按类别分组，频次数字 = 多少屏在使用该模式。点击 tag 查看具体在哪些竞品哪些屏出现。</p>
+    <div id="patterns-grid" class="tag-categories"></div>
+  </section>
+
+  <!-- ─────────────────────── Tab 5: 分析方法论 ─────────────────────── -->
+  <section id="tab-methodology" class="tab-pane">
+    <h2>分析方法论 / 框架与标准</h2>
+    <p class="lede">所有竞品分析必须按这套标准执行。两个分析师独立打分差异 &gt; 20 分时需复盘对齐。</p>
+
+    <div class="methodology-toc">
+      <strong>目录</strong>
+      <ol>
+        <li><a href="#m-framework">六层分析框架</a></li>
+        <li><a href="#m-belief">什么是"核心信仰链"</a></li>
+        <li><a href="#m-objection">什么是"反对意见处理"</a></li>
+        <li><a href="#m-scoring">三板斧打分锚点</a></li>
+        <li><a href="#m-milestone">里程碑屏的定义</a></li>
+        <li><a href="#m-process">完整分析流程</a></li>
+        <li><a href="#m-howto">如何添加新竞品</a></li>
+      </ol>
+    </div>
+
+    <article class="method-section" id="m-framework">
+      <h3>1. 六层分析框架</h3>
+      <p>每个竞品的 OB 分析按 L1→L6 顺序填充：</p>
+      <ul>
+        <li><strong>L1 基础档案</strong>（10 分钟可填）：App 名 / 厂商 / 商业模式 / 定价 / 总屏数 / 目标用户画像</li>
+        <li><strong>L2 核心信仰链 + 反对意见</strong>（最关键的诊断层）</li>
+        <li><strong>L3 三板斧逐屏打分</strong>：8–15 个里程碑屏 × (情绪 + 预期 + 价值感知)</li>
+        <li><strong>L4 设计模式 checklist</strong>：标签化、可对比</li>
+        <li><strong>L5 Paywall 深拆</strong>：Hero / 文案 / 权益 / 定价 / CTA</li>
+        <li><strong>L6 3 个关键洞察</strong>：创新 + 反常规 + 弱点（限 ≤300 字自由写）</li>
+      </ul>
+    </article>
+
+    <article class="method-section" id="m-belief">
+      <h3>2. 什么是"核心信仰链"</h3>
+      <p>用一句话回答：<strong>"这个 OB 想让用户完成从【X】到【Y】的认知转换。"</strong></p>
+      <p>这是整个分析的"灵魂"。如果你能用一句话写清楚一个竞品的信仰链，就说明你真的看懂了。写不清楚的话，后面的打分再细也只是表面功夫。</p>
+      <p><strong>示例（Arvin）</strong>：</p>
+      <ul>
+        <li>From: 我的产品图很丑，销量上不去</li>
+        <li>To: 不订阅 Arvin = 放弃增长</li>
+      </ul>
+    </article>
+
+    <article class="method-section" id="m-objection">
+      <h3>3. 什么是"反对意见处理"</h3>
+      <p>反对意见（Objection）= 用户在订阅前心里没说出口的犹豫/疑虑。每个成功的 OB 本质上都是<strong>预先回应用户的反对意见</strong>。</p>
+      <h4>AI 工具类产品最常见的 7 个反对意见：</h4>
+      <table class="anchor-table">
+        <thead><tr><th>反对意见</th><th>用户内心 OS</th><th>OB 通常如何回应</th></tr></thead>
+        <tbody>
+          <tr><td>效果疑虑</td><td>AI 出图真的好用吗？会不会很烂？</td><td>BEFORE/AFTER 演示 + 多品类样片</td></tr>
+          <tr><td>替代品疑虑</td><td>我自己用 Midjourney 也能做</td><td>强调易用 / 业务结果（不是单纯出图）</td></tr>
+          <tr><td>价格疑虑</td><td>AI 订阅这么贵，划得来吗？</td><td>$/week 颗粒化 + Save X% 锚定</td></tr>
+          <tr><td>使用频率疑虑</td><td>我可能用不了几次</td><td>全功能矩阵 + 多品类模板（暗示高频）</td></tr>
+          <tr><td>复杂度疑虑</td><td>会不会很难用？</td><td>"One Click" 文案 + 极简交互演示</td></tr>
+          <tr><td>信任疑虑</td><td>是不是野鸡 app？</td><td>用户数 / 媒体引用 / 奖章</td></tr>
+          <tr><td>数据安全疑虑</td><td>我的产品图传上去安全吗？</td><td>通常被回避，或 ATT 文案软处理</td></tr>
+        </tbody>
+      </table>
+      <p>填这个字段会逼着分析师<strong>从"用户视角"看 OB</strong>，而不是"产品视角"。两个视角差异极大：</p>
+      <ul>
+        <li>产品视角：这个 OB 展示了 X 个功能。（描述）</li>
+        <li>用户视角：这个 OB 在帮我打消"XX"的疑虑。（诊断）</li>
+      </ul>
+    </article>
+
+    <article class="method-section" id="m-scoring">
+      <h3>4. 三板斧打分锚点</h3>
+      <p>0–100 打分必须按下面的锚点。否则每个分析师按自己感觉给分，结果不可比。</p>
+      <h4>情绪 Emotion 锚点</h4>
+      <table class="anchor-table"><tbody id="anchor-emotion"></tbody></table>
+      <h4>预期 Expectation 锚点</h4>
+      <table class="anchor-table"><tbody id="anchor-expectation"></tbody></table>
+      <h4>价值感知 Value 锚点</h4>
+      <table class="anchor-table"><tbody id="anchor-value"></tbody></table>
+      <p style="margin-top:12px;"><strong>对齐机制</strong>：两人独立打分，差异 ≥ 20 分时复盘对齐。前 3 个竞品分析后，团队会形成稳定的"打分手感"。</p>
+    </article>
+
+    <article class="method-section" id="m-milestone">
+      <h3>5. 里程碑屏的定义</h3>
+      <p><strong>"屏"= 一个独立的刺激单元。</strong>可以是：</p>
+      <ul>
+        <li>一个静态 UI 屏</li>
+        <li>一段连续的视频/动画（哪怕里面有多个画面切换，只要叙事连续，算 1 屏）</li>
+        <li>一个决策/输入表单</li>
+      </ul>
+      <p><strong>不计入"屏"的</strong>：&lt; 2 秒的转场/loading、纯品牌 splash（除非内容丰富）。</p>
+      <p><strong>打分粒度</strong>：每个 OB 取 8–15 个里程碑屏即可，不要逐屏。原因：很多屏只是过渡，逐屏打分会稀释信号。</p>
+    </article>
+
+    <article class="method-section" id="m-process">
+      <h3>6. 完整分析流程（每竞品约 60–90 分钟）</h3>
+      <ol>
+        <li><strong>看一遍完整 OB</strong>（不快进，跟随情绪体验）—— 5 分钟</li>
+        <li><strong>填 L1 基础档案</strong>（事实层）—— 10 分钟</li>
+        <li><strong>写 L2 信仰链 + 反对意见</strong>（这一步最难，做不好返工）—— 20 分钟</li>
+        <li><strong>定里程碑屏 + 截图</strong> —— 10 分钟</li>
+        <li><strong>L3 逐屏三板斧打分</strong>（参照锚点）—— 15 分钟</li>
+        <li><strong>L4 设计模式 checklist</strong>（基本是勾选）—— 5 分钟</li>
+        <li><strong>L5 Paywall 深拆</strong> —— 10 分钟</li>
+        <li><strong>L6 写 3 个洞察</strong>（精炼，≤ 300 字）—— 15 分钟</li>
+      </ol>
+    </article>
+
+    <article class="method-section" id="m-howto">
+      <h3>7. 如何添加新竞品</h3>
+      <ol>
+        <li>把 8–15 个里程碑屏的截图放到 <code>screenshots/&lt;competitor-id&gt;/</code> 文件夹（建议命名 <code>01-xxx.jpg</code>, <code>02-xxx.jpg</code>）</li>
+        <li>打开 <code>data.js</code>，复制 Arvin 那一段，按字段填新竞品数据</li>
+        <li>push 进 <code>window.COMPETITORS</code> 数组</li>
+        <li>刷新 <code>index.html</code></li>
+      </ol>
+      <p>所有视图（Tab 1–4）会自动反映新竞品，不需要改 HTML/JS。</p>
+    </article>
+  </section>
+</main>
+
+<!-- 图片放大 modal -->
+<div id="image-overlay" class="image-overlay"><img id="image-overlay-img" src="" alt=""></div>
+<!-- tag 详情 modal -->
+<div id="tag-detail-overlay" class="tag-detail-overlay">
+  <div class="tag-detail-modal" id="tag-detail-content"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
