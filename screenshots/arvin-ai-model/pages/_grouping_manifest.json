@@ -1,0 +1,258 @@
+[
+  {
+    "page": 1,
+    "frames": [
+      "f027.jpg"
+    ],
+    "frame_count": 1,
+    "t_start_sec": 13.5,
+    "t_end_sec": 13.5,
+    "duration_sec": 0.5
+  },
+  {
+    "page": 2,
+    "frames": [
+      "f034.jpg",
+      "f035.jpg",
+      "f036.jpg",
+      "f037.jpg",
+      "f038.jpg",
+      "f039.jpg",
+      "f040.jpg",
+      "f042.jpg",
+      "f043.jpg",
+      "f045.jpg",
+      "f047.jpg"
+    ],
+    "frame_count": 11,
+    "t_start_sec": 17.0,
+    "t_end_sec": 23.5,
+    "duration_sec": 7.0
+  },
+  {
+    "page": 3,
+    "frames": [
+      "f049.jpg"
+    ],
+    "frame_count": 1,
+    "t_start_sec": 24.5,
+    "t_end_sec": 24.5,
+    "duration_sec": 0.5
+  },
+  {
+    "page": 4,
+    "frames": [
+      "f061.jpg",
+      "f062.jpg",
+      "f063.jpg",
+      "f064.jpg",
+      "f065.jpg",
+      "f067.jpg",
+      "f068.jpg",
+      "f071.jpg",
+      "f072.jpg",
+      "f073.jpg",
+      "f074.jpg",
+      "f075.jpg",
+      "f076.jpg",
+      "f077.jpg",
+      "f078.jpg",
+      "f079.jpg",
+      "f080.jpg",
+      "f081.jpg",
+      "f082.jpg",
+      "f083.jpg",
+      "f084.jpg",
+      "f085.jpg",
+      "f088.jpg",
+      "f089.jpg",
+      "f090.jpg",
+      "f091.jpg",
+      "f092.jpg",
+      "f093.jpg",
+      "f096.jpg"
+    ],
+    "frame_count": 29,
+    "t_start_sec": 30.5,
+    "t_end_sec": 48.0,
+    "duration_sec": 18.0
+  },
+  {
+    "page": 5,
+    "frames": [
+      "f103.jpg",
+      "f104.jpg",
+      "f105.jpg",
+      "f106.jpg",
+      "f107.jpg",
+      "f108.jpg",
+      "f109.jpg",
+      "f110.jpg",
+      "f111.jpg",
+      "f112.jpg",
+      "f113.jpg",
+      "f114.jpg",
+      "f115.jpg",
+      "f116.jpg",
+      "f117.jpg",
+      "f118.jpg",
+      "f121.jpg",
+      "f123.jpg",
+      "f124.jpg",
+      "f125.jpg",
+      "f126.jpg",
+      "f127.jpg",
+      "f128.jpg",
+      "f129.jpg",
+      "f130.jpg",
+      "f131.jpg",
+      "f132.jpg",
+      "f133.jpg",
+      "f134.jpg",
+      "f135.jpg",
+      "f136.jpg",
+      "f137.jpg",
+      "f139.jpg",
+      "f140.jpg",
+      "f141.jpg",
+      "f142.jpg",
+      "f143.jpg",
+      "f145.jpg",
+      "f146.jpg",
+      "f147.jpg",
+      "f148.jpg"
+    ],
+    "frame_count": 41,
+    "t_start_sec": 51.5,
+    "t_end_sec": 74.0,
+    "duration_sec": 23.0
+  },
+  {
+    "page": 6,
+    "frames": [
+      "f153.jpg",
+      "f154.jpg"
+    ],
+    "frame_count": 2,
+    "t_start_sec": 76.5,
+    "t_end_sec": 77.0,
+    "duration_sec": 1.0
+  },
+  {
+    "page": 7,
+    "frames": [
+      "f160.jpg",
+      "f161.jpg",
+      "f162.jpg",
+      "f163.jpg",
+      "f165.jpg",
+      "f166.jpg",
+      "f169.jpg",
+      "f170.jpg",
+      "f173.jpg",
+      "f174.jpg"
+    ],
+    "frame_count": 10,
+    "t_start_sec": 80.0,
+    "t_end_sec": 87.0,
+    "duration_sec": 7.5
+  },
+  {
+    "page": 8,
+    "frames": [
+      "f182.jpg"
+    ],
+    "frame_count": 1,
+    "t_start_sec": 91.0,
+    "t_end_sec": 91.0,
+    "duration_sec": 0.5
+  },
+  {
+    "page": 9,
+    "frames": [
+      "f186.jpg",
+      "f187.jpg",
+      "f188.jpg",
+      "f190.jpg",
+      "f191.jpg"
+    ],
+    "frame_count": 5,
+    "t_start_sec": 93.0,
+    "t_end_sec": 95.5,
+    "duration_sec": 3.0
+  },
+  {
+    "page": 10,
+    "frames": [
+      "f195.jpg"
+    ],
+    "frame_count": 1,
+    "t_start_sec": 97.5,
+    "t_end_sec": 97.5,
+    "duration_sec": 0.5
+  },
+  {
+    "page": 11,
+    "frames": [
+      "f199.jpg",
+      "f200.jpg",
+      "f201.jpg",
+      "f204.jpg",
+      "f207.jpg",
+      "f208.jpg",
+      "f210.jpg",
+      "f212.jpg",
+      "f213.jpg",
+      "f214.jpg",
+      "f217.jpg",
+      "f219.jpg",
+      "f221.jpg"
+    ],
+    "frame_count": 13,
+    "t_start_sec": 99.5,
+    "t_end_sec": 110.5,
+    "duration_sec": 11.5
+  },
+  {
+    "page": 12,
+    "frames": [
+      "f225.jpg",
+      "f228.jpg",
+      "f229.jpg",
+      "f230.jpg",
+      "f231.jpg",
+      "f232.jpg",
+      "f234.jpg"
+    ],
+    "frame_count": 7,
+    "t_start_sec": 112.5,
+    "t_end_sec": 117.0,
+    "duration_sec": 5.0
+  },
+  {
+    "page": 13,
+    "frames": [
+      "f238.jpg",
+      "f239.jpg",
+      "f240.jpg",
+      "f241.jpg",
+      "f243.jpg",
+      "f244.jpg",
+      "f245.jpg",
+      "f246.jpg",
+      "f247.jpg",
+      "f248.jpg",
+      "f250.jpg",
+      "f252.jpg",
+      "f253.jpg",
+      "f255.jpg",
+      "f258.jpg",
+      "f259.jpg",
+      "f260.jpg"
+    ],
+    "frame_count": 17,
+    "t_start_sec": 119.0,
+    "t_end_sec": 130.0,
+    "duration_sec": 11.5
+  }
+]

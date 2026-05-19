@@ -85,9 +85,10 @@
     <div class="methodology-toc">
       <strong>目录</strong>
       <ol>
-        <li><a href="#m-framework">六层分析框架</a></li>
+        <li><a href="#m-framework">七层分析框架</a></li>
         <li><a href="#m-belief">什么是"核心信仰链"</a></li>
         <li><a href="#m-objection">什么是"反对意见处理"</a></li>
+        <li><a href="#m-triangulation">什么是"三角验证" / L0 的作用</a></li>
         <li><a href="#m-scoring">三板斧打分锚点</a></li>
         <li><a href="#m-milestone">里程碑屏的定义</a></li>
         <li><a href="#m-process">完整分析流程</a></li>
@@ -96,16 +97,37 @@
     </div>
 
     <article class="method-section" id="m-framework">
-      <h3>1. 六层分析框架</h3>
-      <p>每个竞品的 OB 分析按 L1→L6 顺序填充：</p>
+      <h3>1. 七层分析框架</h3>
+      <p>每个竞品的 OB 分析按 L0→L6 顺序填充：</p>
       <ul>
-        <li><strong>L1 基础档案</strong>（10 分钟可填）：App 名 / 厂商 / 商业模式 / 定价 / 总屏数 / 目标用户画像</li>
+        <li><strong>L0 外部档案</strong>（App Store 公开数据，三角验证用）：开发者 / 厂商策略 / 完整 IAP / 评分 / 更新节奏 / 官方定位</li>
+        <li><strong>L1 基础档案</strong>（10 分钟可填）：商业模式 / 定价 / 总屏数 / 目标用户画像</li>
         <li><strong>L2 核心信仰链 + 反对意见</strong>（最关键的诊断层）</li>
         <li><strong>L3 三板斧逐屏打分</strong>：8–15 个里程碑屏 × (情绪 + 预期 + 价值感知)</li>
         <li><strong>L4 设计模式 checklist</strong>：标签化、可对比</li>
         <li><strong>L5 Paywall 深拆</strong>：Hero / 文案 / 权益 / 定价 / CTA</li>
         <li><strong>L6 3 个关键洞察</strong>：创新 + 反常规 + 弱点（限 ≤300 字自由写）</li>
       </ul>
+    </article>
+
+    <article class="method-section" id="m-triangulation">
+      <h3>4. 什么是"三角验证" / L0 的作用</h3>
+      <p>严格意义的三角验证 = 从 ≥ 3 个<strong>互相独立</strong>的数据源交叉印证同一个结论。只看 OB 视频内部信号不算三角验证。</p>
+      <p><strong>OB 分析的三个独立数据源</strong>：</p>
+      <ul>
+        <li>📱 <strong>OB 流程本身</strong>（L1–L6）—— 厂商想让用户怎么想</li>
+        <li>🏪 <strong>App Store 公开数据</strong>（L0）—— 厂商在前台说什么 + 真实运营数据</li>
+        <li>💬 <strong>用户评论</strong>（暂未实施）—— 真实用户实际怎么想</li>
+      </ul>
+      <p><strong>L0 重点抓哪些数据：</strong></p>
+      <ul>
+        <li>开发者 + 旗下其他 app —— 揭示厂商战略和资源</li>
+        <li>App Store 副标题 + 描述 + 5 大 feature —— 厂商前台主推的卖点（和 OB 推的可能不一致！）</li>
+        <li>完整 IAP 清单 —— 定价的 ground truth（含遗留产品、动态测试价、消耗品兜底）</li>
+        <li>评分 + 评分数 + 版本号 + 更新节奏 —— 产品成熟度信号</li>
+        <li>语言覆盖 —— 目标市场判断</li>
+      </ul>
+      <p><strong>用法</strong>：写 L1 的"目标用户画像"时，必须引用 L0 数据作交叉验证。比如 Arvin 的 OB 信号指向"预算敏感小卖家"，L0 的 IAP 清单确认了 $0.99 / $9.99 的消耗品包恰好对应"不订阅但小额付费"的人群——三角验证成功。</p>
     </article>
 
     <article class="method-section" id="m-belief">
@@ -143,7 +165,7 @@
     </article>
 
     <article class="method-section" id="m-scoring">
-      <h3>4. 三板斧打分锚点</h3>
+      <h3>5. 三板斧打分锚点</h3>
       <p>0–100 打分必须按下面的锚点。否则每个分析师按自己感觉给分，结果不可比。</p>
       <h4>情绪 Emotion 锚点</h4>
       <table class="anchor-table"><tbody id="anchor-emotion"></tbody></table>
@@ -155,7 +177,7 @@
     </article>
 
     <article class="method-section" id="m-milestone">
-      <h3>5. 里程碑屏的定义</h3>
+      <h3>6. 里程碑屏的定义</h3>
       <p><strong>"屏"= 一个独立的刺激单元。</strong>可以是：</p>
       <ul>
         <li>一个静态 UI 屏</li>
@@ -167,21 +189,22 @@
     </article>
 
     <article class="method-section" id="m-process">
-      <h3>6. 完整分析流程（每竞品约 60–90 分钟）</h3>
+      <h3>7. 完整分析流程（每竞品约 70–100 分钟）</h3>
       <ol>
+        <li><strong>抓 L0 外部档案</strong>（App Store 公开数据）—— 10 分钟</li>
         <li><strong>看一遍完整 OB</strong>（不快进，跟随情绪体验）—— 5 分钟</li>
-        <li><strong>填 L1 基础档案</strong>（事实层）—— 10 分钟</li>
+        <li><strong>填 L1 基础档案</strong>（事实层 + 引用 L0 三角验证）—— 10 分钟</li>
         <li><strong>写 L2 信仰链 + 反对意见</strong>（这一步最难，做不好返工）—— 20 分钟</li>
         <li><strong>定里程碑屏 + 截图</strong> —— 10 分钟</li>
         <li><strong>L3 逐屏三板斧打分</strong>（参照锚点）—— 15 分钟</li>
         <li><strong>L4 设计模式 checklist</strong>（基本是勾选）—— 5 分钟</li>
-        <li><strong>L5 Paywall 深拆</strong> —— 10 分钟</li>
+        <li><strong>L5 Paywall 深拆</strong>（含 IAP 映射）—— 10 分钟</li>
         <li><strong>L6 写 3 个洞察</strong>（精炼，≤ 300 字）—— 15 分钟</li>
       </ol>
     </article>
 
     <article class="method-section" id="m-howto">
-      <h3>7. 如何添加新竞品</h3>
+      <h3>8. 如何添加新竞品</h3>
       <ol>
         <li>把 8–15 个里程碑屏的截图放到 <code>screenshots/&lt;competitor-id&gt;/</code> 文件夹（建议命名 <code>01-xxx.jpg</code>, <code>02-xxx.jpg</code>）</li>
         <li>打开 <code>data.js</code>，复制 Arvin 那一段，按字段填新竞品数据</li>
@@ -194,7 +217,14 @@
 </main>
 
 <!-- 图片放大 modal -->
-<div id="image-overlay" class="image-overlay"><img id="image-overlay-img" src="" alt=""></div>
+<div id="image-overlay" class="image-overlay">
+  <button class="overlay-close" id="overlay-close" aria-label="关闭">×</button>
+  <button class="overlay-nav prev" id="overlay-prev" aria-label="上一张">‹</button>
+  <img id="image-overlay-img" src="" alt="">
+  <button class="overlay-nav next" id="overlay-next" aria-label="下一张">›</button>
+  <div class="overlay-counter" id="overlay-counter"></div>
+  <div class="overlay-hint">← → 切换 · Esc 关闭</div>
+</div>
 <!-- tag 详情 modal -->
 <div id="tag-detail-overlay" class="tag-detail-overlay">
   <div class="tag-detail-modal" id="tag-detail-content"></div>
